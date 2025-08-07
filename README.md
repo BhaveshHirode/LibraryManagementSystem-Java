@@ -72,9 +72,8 @@ LibraryManagementSystem/       ←  Root project folder
    ```bash
     git clone https://github.com/bhaveshhirode/LibraryManagementSystem
    ```
-
+   
 2. Open in IntelliJ or VS Code
-
 3. Navigate to `Main.java` → Right-click → `Run 'Main.main()'`
 
 ---
