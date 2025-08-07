@@ -83,8 +83,8 @@ LibraryManagementSystem/       ←  Root project folder
 
 >  Screenshot of the program running in console:
 
-![Library Output](screenshots/running-output.png)
-![Library Output](screenshots/running-output1.png)
+![Library Output 1](screenshots/running-output.png)
+![Library Output 2](screenshots/running-output1.png)
 
 ---
 
